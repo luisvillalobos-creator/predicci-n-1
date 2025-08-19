@@ -1,0 +1,44 @@
+/* Este archivo se deja vacío ya que los estilos de Tailwind CSS
+   se están cargando a través del CDN en public/index.html. */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInTop {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInBottom {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-in-top {
+  animation: slideInTop 1s ease-out;
+}
+
+.animate-slide-in-bottom {
+  animation: slideInBottom 1s ease-out 0.5s;
+}
