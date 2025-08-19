@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+3237-NBGJO,Male,0,No,No,2,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Mailed check,47.85,108.15,Yes
+9305-CDWPC,Male,0,No,No,57,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),110.15,6403.4,No
+7589-GOWOQ,Female,1,No,No,3,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,75.45,206.5,Yes
+9237-HQJSM,Female,0,Yes,No,41,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),99.4,4093.5,No
+4072-WOUHI,Female,0,Yes,Yes,11,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),54.7,585.15,No
+8929-HBEPO,Female,0,No,No,12,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,45.95,541.3,Yes
+2967-QYJXH,Male,0,Yes,Yes,70,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,109.95,7444.85,No
+5906-CUYWO,Male,0,Yes,Yes,28,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),108.6,3035.05,No
+4729-BQWWX,Male,0,No,No,12,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),62.0,735.25,No
+2315-KBLPR,Female,0,No,No,33,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),90.25,2965.1,No

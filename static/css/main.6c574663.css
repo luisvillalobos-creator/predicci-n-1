@@ -1,0 +1,2 @@
+@keyframes fadeIn{0%{opacity:0}to{opacity:1}}@keyframes slideInTop{0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes slideInBottom{0%{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.animate-fade-in{animation:fadeIn 1s ease-out}.animate-slide-in-top{animation:slideInTop 1s ease-out}.animate-slide-in-bottom{animation:slideInBottom 1s ease-out .5s}
+/*# sourceMappingURL=main.6c574663.css.map*/
